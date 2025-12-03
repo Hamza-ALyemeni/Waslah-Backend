@@ -12,6 +12,8 @@
     <div class="container">
         <a class="navbar-brand" href="/admin">Admin Panel</a>
         <a class="nav-link text-white" href="/admin/categories">Categories</a>
+        <a class="nav-link text-white" href="/admin/questions">Questions</a>
+
     </div>
 </nav>
 
